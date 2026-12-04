@@ -355,13 +355,26 @@ En Moodle, **el link de su repositorio** (`https://github.com/<su-usuario>/parci
 ## Mi entrega
 
 **Nombre:**
-
+valentina geraldine barreto
 **Cómo ejecuté las pruebas** (sistema operativo y comandos):
+Utilicé Windows y la terminal PowerShell de Visual Studio Code. Los comandos utilizados fueron:
+
+.\mvnw.cmd test
+
+.\mvnw.cmd test "-Dtest=PrestamoControllerTest"
+
+.\mvnw.cmd test "-Dtest=PrestamoIntegracionTest"
+
+npm install
+
+npx playwright install chromium
+
+npx playwright test
 
 **Casos libres** (qué prueba cada uno):
 
-- Punto 1 (caso 1.4):
-- Punto 2 (caso 2.4):
-- Punto 3 (caso 3.4):
+- Punto 1 (caso 1.4):Verificar que al devolver un libro en la fecha límite no se genere ninguna multa.
+- Punto 2 (caso 2.4):Comprobar que al enviar una fecha con formato incorrecto la API responda con un error 400.
+- Punto 3 (caso 3.4):Verificar que no se pueda realizar un préstamo cuando el libro no tiene ejemplares disponibles.
 
 **Observaciones** (defectos encontrados, dificultades):
